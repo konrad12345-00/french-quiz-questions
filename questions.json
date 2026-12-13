@@ -1,0 +1,721 @@
+[
+  {
+    "id": "pc-imp-01",
+    "topic": "passé composé / imparfait",
+    "level": 1,
+    "q": "Quand j'étais petit, je ____ souvent chez mes grands-parents.",
+    "options": [
+      "allais",
+      "suis allé"
+    ],
+    "answer": 0,
+    "explain": "Zwyczaj z przeszłości (souvent, quand j'étais petit) to imparfait."
+  },
+  {
+    "id": "pc-imp-02",
+    "topic": "passé composé / imparfait",
+    "level": 1,
+    "q": "Hier soir, nous ____ au restaurant.",
+    "options": [
+      "dînions",
+      "avons dîné"
+    ],
+    "answer": 1,
+    "explain": "Konkretne, zakończone zdarzenie w określonym momencie to passé composé."
+  },
+  {
+    "id": "pc-imp-03",
+    "topic": "passé composé / imparfait",
+    "level": 1,
+    "q": "Il ____ quand je suis sorti de la maison.",
+    "options": [
+      "a plu",
+      "pleuvait"
+    ],
+    "answer": 1,
+    "explain": "Padało w tle (imparfait), a moje wyjście to akcja (passé composé)."
+  },
+  {
+    "id": "pc-imp-04",
+    "topic": "passé composé / imparfait",
+    "level": 1,
+    "q": "Soudain, le téléphone ____.",
+    "options": [
+      "sonnait",
+      "a sonné"
+    ],
+    "answer": 1,
+    "explain": "Soudain sygnalizuje nagłe zdarzenie, więc passé composé."
+  },
+  {
+    "id": "pc-imp-05",
+    "topic": "passé composé / imparfait",
+    "level": 1,
+    "q": "Je ____ fatigué, alors je suis rentré tôt.",
+    "options": [
+      "étais",
+      "ai été"
+    ],
+    "answer": 0,
+    "explain": "Stan (zmęczenie) opisujemy w imparfait. Akcją jest dopiero powrót."
+  },
+  {
+    "id": "pc-imp-06",
+    "topic": "passé composé / imparfait",
+    "level": 1,
+    "q": "Pendant que Marie ____ le dîner, les enfants jouaient.",
+    "options": [
+      "a préparé",
+      "préparait"
+    ],
+    "answer": 1,
+    "explain": "Pendant que oznacza dwie równoległe czynności w tle, więc imparfait."
+  },
+  {
+    "id": "pc-imp-07",
+    "topic": "passé composé / imparfait",
+    "level": 1,
+    "q": "Samedi dernier, je ____ à huit heures, puis j'ai pris mon café.",
+    "options": [
+      "me levais",
+      "me suis levé"
+    ],
+    "answer": 1,
+    "explain": "Jedna z kilku akcji następujących po sobie (puis), więc passé composé."
+  },
+  {
+    "id": "pc-imp-08",
+    "topic": "passé composé / imparfait",
+    "level": 1,
+    "q": "Hier, il ____ très beau, donc nous sommes allés à la plage.",
+    "options": [
+      "a fait",
+      "faisait"
+    ],
+    "answer": 1,
+    "explain": "Pułapka: mimo hier, opis pogody to tło, więc imparfait."
+  },
+  {
+    "id": "pc-imp-09",
+    "topic": "passé composé / imparfait",
+    "level": 1,
+    "q": "Nous ____ pendant deux heures hier.",
+    "options": [
+      "marchions",
+      "avons marché"
+    ],
+    "answer": 1,
+    "explain": "Czas trwania z wyraźnymi granicami (pendant deux heures) to passé composé."
+  },
+  {
+    "id": "pc-imp-10",
+    "topic": "passé composé / imparfait",
+    "level": 1,
+    "q": "Quand je l'ai vu, il ____ un manteau rouge.",
+    "options": [
+      "a porté",
+      "portait"
+    ],
+    "answer": 1,
+    "explain": "Opis wyglądu w momencie zdarzenia to tło, więc imparfait."
+  },
+  {
+    "id": "pc-imp-11",
+    "topic": "passé composé / imparfait",
+    "level": 2,
+    "q": "Pendant que je lisais, on ____ à la porte.",
+    "options": [
+      "a frappé",
+      "frappait",
+      "frappe"
+    ],
+    "answer": 0,
+    "explain": "Tło: czytałem (imparfait). Nagłe wydarzenie, które je przerywa: passé composé."
+  },
+  {
+    "id": "pc-imp-12",
+    "topic": "passé composé / imparfait",
+    "level": 2,
+    "q": "Il ____ tous les jours à huit heures, mais ce matin il est parti plus tôt.",
+    "options": [
+      "partait",
+      "est parti",
+      "était parti"
+    ],
+    "answer": 0,
+    "explain": "Powtarzający się zwyczaj (tous les jours) to imparfait. Wyjątek (ce matin) dostał passé composé."
+  },
+  {
+    "id": "pqp-01",
+    "topic": "plus-que-parfait",
+    "level": 2,
+    "q": "Quand je suis arrivé à la gare, le train ____ déjà.",
+    "options": [
+      "partait",
+      "est parti",
+      "était parti"
+    ],
+    "answer": 2,
+    "explain": "Pociąg odjechał PRZED moim przyjazdem, więc potrzebny jest czas wcześniejszy niż passé composé: plus-que-parfait."
+  },
+  {
+    "id": "pqp-02",
+    "topic": "plus-que-parfait",
+    "level": 2,
+    "q": "Quand je suis rentré, j'ai vu que j'____ mes clés au bureau.",
+    "options": [
+      "laissais",
+      "ai laissé",
+      "avais laissé"
+    ],
+    "answer": 2,
+    "explain": "Zostawienie kluczy zdarzyło się wcześniej niż zauważenie tego, więc plus-que-parfait."
+  },
+  {
+    "id": "sav-01",
+    "topic": "su / savais",
+    "level": 2,
+    "q": "Hier, j'ai enfin ____ la vérité.",
+    "options": [
+      "su",
+      "savais",
+      "sais"
+    ],
+    "answer": 0,
+    "explain": "Savoir w passé composé zmienia znaczenie: j'ai su = dowiedziałem się. Je savais = wiedziałem (stan)."
+  },
+  {
+    "id": "acc-01",
+    "topic": "accord du participe passé",
+    "level": 2,
+    "q": "Les fleurs que j'ai ____ sont magnifiques.",
+    "options": [
+      "acheté",
+      "achetées",
+      "achetés"
+    ],
+    "answer": 1,
+    "explain": "Z avoir participe zgadza się z COD, jeśli stoi PRZED czasownikiem. Que = les fleurs (rodzaj żeński, l. mnoga)."
+  },
+  {
+    "id": "acc-02",
+    "topic": "accord du participe passé",
+    "level": 2,
+    "q": "Elle est ____ à la fête hier.",
+    "options": [
+      "allé",
+      "allée",
+      "allées"
+    ],
+    "answer": 1,
+    "explain": "Z être participe zgadza się z podmiotem: elle, więc allée."
+  },
+  {
+    "id": "acc-03",
+    "topic": "accord du participe passé",
+    "level": 2,
+    "q": "La lettre qu'il m'a ____ est arrivée.",
+    "options": [
+      "écrit",
+      "écrite",
+      "écrits"
+    ],
+    "answer": 1,
+    "explain": "COD (que = la lettre) stoi przed czasownikiem, więc zgoda w rodzaju żeńskim."
+  },
+  {
+    "id": "acc-04",
+    "topic": "accord du participe passé",
+    "level": 3,
+    "q": "Elle s'est ____ les mains avant de manger.",
+    "options": [
+      "lavé",
+      "lavée",
+      "lavées"
+    ],
+    "answer": 0,
+    "explain": "COD to les mains i stoi PO czasowniku, więc bez zgody. Se jest tu tylko dopełnieniem dalszym."
+  },
+  {
+    "id": "acc-05",
+    "topic": "accord du participe passé",
+    "level": 3,
+    "q": "Marie et Julie se sont ____ hier.",
+    "options": [
+      "téléphoné",
+      "téléphonées",
+      "téléphonés"
+    ],
+    "answer": 0,
+    "explain": "Téléphoner à quelqu'un: se to dopełnienie dalsze (COI), nie bliższe, więc participe się nie zmienia."
+  },
+  {
+    "id": "sub-01",
+    "topic": "subjonctif / indicatif",
+    "level": 2,
+    "q": "Je ne pense pas qu'il ____ raison.",
+    "options": [
+      "ait",
+      "a",
+      "aie"
+    ],
+    "answer": 0,
+    "explain": "Penser w przeczeniu wymaga subjonctif: qu'il ait."
+  },
+  {
+    "id": "sub-02",
+    "topic": "subjonctif / indicatif",
+    "level": 2,
+    "q": "Je pense qu'il ____ raison.",
+    "options": [
+      "ait",
+      "a",
+      "aie"
+    ],
+    "answer": 1,
+    "explain": "Penser w twierdzeniu wymaga indicatif: qu'il a."
+  },
+  {
+    "id": "sub-03",
+    "topic": "subjonctif / indicatif",
+    "level": 2,
+    "q": "Bien qu'elle ____ fatiguée, elle a continué à travailler.",
+    "options": [
+      "est",
+      "soit",
+      "sera"
+    ],
+    "answer": 1,
+    "explain": "Bien que zawsze wymaga subjonctif."
+  },
+  {
+    "id": "sub-04",
+    "topic": "subjonctif / indicatif",
+    "level": 2,
+    "q": "Je suis content que vous ____ venus.",
+    "options": [
+      "êtes",
+      "soyez",
+      "serez"
+    ],
+    "answer": 1,
+    "explain": "Wyrażanie uczuć (content que) wymaga subjonctif. Tu: subjonctif passé (soyez venus)."
+  },
+  {
+    "id": "sub-05",
+    "topic": "subjonctif / indicatif",
+    "level": 2,
+    "q": "Avant que tu ____, dis-moi au revoir.",
+    "options": [
+      "pars",
+      "partes",
+      "partiras"
+    ],
+    "answer": 1,
+    "explain": "Avant que zawsze wymaga subjonctif (que tu partes)."
+  },
+  {
+    "id": "sub-06",
+    "topic": "subjonctif / indicatif",
+    "level": 3,
+    "q": "Il est probable qu'il ____ demain.",
+    "options": [
+      "vienne",
+      "viendra",
+      "venir"
+    ],
+    "answer": 1,
+    "explain": "Il est probable que + indicatif, inaczej niż il est possible que + subjonctif."
+  },
+  {
+    "id": "sub-07",
+    "topic": "subjonctif / indicatif",
+    "level": 3,
+    "q": "C'est la plus belle ville que je ____ jamais vue.",
+    "options": [
+      "ai",
+      "aie",
+      "aurai"
+    ],
+    "answer": 1,
+    "explain": "Po superlatywie (le plus, le seul, le premier) często stosuje się subjonctif."
+  },
+  {
+    "id": "sub-08",
+    "topic": "subjonctif / indicatif",
+    "level": 3,
+    "q": "Après qu'il ____ parti, nous avons mangé.",
+    "options": [
+      "soit",
+      "est",
+      "fût"
+    ],
+    "answer": 1,
+    "explain": "Après que + indicatif (częsty błąd to subjonctif jak po avant que)."
+  },
+  {
+    "id": "hyp-01",
+    "topic": "hypothèse (si)",
+    "level": 2,
+    "q": "S'il ____ beau demain, nous irons à la plage.",
+    "options": [
+      "fera",
+      "ferait",
+      "fait"
+    ],
+    "answer": 2,
+    "explain": "Si + présent, a w zdaniu głównym futur. Po si nie stosujemy futur ani conditionnel."
+  },
+  {
+    "id": "hyp-02",
+    "topic": "hypothèse (si)",
+    "level": 2,
+    "q": "Si j'avais plus de temps, je ____ plus souvent.",
+    "options": [
+      "voyageais",
+      "voyagerais",
+      "voyagerai"
+    ],
+    "answer": 1,
+    "explain": "Si + imparfait daje conditionnel présent."
+  },
+  {
+    "id": "hyp-03",
+    "topic": "hypothèse (si)",
+    "level": 3,
+    "q": "Si j'avais su, je ne ____ pas venu.",
+    "options": [
+      "serais",
+      "suis",
+      "étais"
+    ],
+    "answer": 0,
+    "explain": "Si + plus-que-parfait daje conditionnel passé: je ne serais pas venu."
+  },
+  {
+    "id": "pro-01",
+    "topic": "pronoms",
+    "level": 2,
+    "q": "Tu as parlé à Marie ? — Oui, je ____ ai parlé.",
+    "options": [
+      "la",
+      "lui",
+      "leur"
+    ],
+    "answer": 1,
+    "explain": "Parler à quelqu'un to dopełnienie dalsze, więc lui."
+  },
+  {
+    "id": "pro-02",
+    "topic": "pronoms",
+    "level": 2,
+    "q": "Tu veux du café ? — Oui, j'____ veux bien.",
+    "options": [
+      "y",
+      "en",
+      "lui"
+    ],
+    "answer": 1,
+    "explain": "Du café (rodzajnik cząstkowy) zastępuje en."
+  },
+  {
+    "id": "pro-03",
+    "topic": "pronoms",
+    "level": 3,
+    "q": "Tu as donné le livre à Paul ? — Oui, je ____ ai donné.",
+    "options": [
+      "le lui",
+      "lui le",
+      "le leur"
+    ],
+    "answer": 0,
+    "explain": "Kolejność: le/la/les przed lui/leur, czyli je le lui ai donné."
+  },
+  {
+    "id": "pro-04",
+    "topic": "pronoms",
+    "level": 3,
+    "q": "Je voudrais ce livre. ____, s'il te plaît !",
+    "options": [
+      "Donne-le-moi",
+      "Donne-moi-le",
+      "Me le donne"
+    ],
+    "answer": 0,
+    "explain": "W rozkazującym twierdzącym: najpierw COD (le), potem moi, z łącznikami."
+  },
+  {
+    "id": "rel-01",
+    "topic": "pronoms relatifs",
+    "level": 2,
+    "q": "Le film ____ je t'ai parlé est sorti hier.",
+    "options": [
+      "que",
+      "dont",
+      "où",
+      "qui"
+    ],
+    "answer": 1,
+    "explain": "Parler de qqch, więc dont."
+  },
+  {
+    "id": "rel-02",
+    "topic": "pronoms relatifs",
+    "level": 2,
+    "q": "La ville ____ j'ai grandi est très petite.",
+    "options": [
+      "que",
+      "dont",
+      "où"
+    ],
+    "answer": 2,
+    "explain": "Miejsce (grandir dans la ville) to où."
+  },
+  {
+    "id": "rel-03",
+    "topic": "pronoms relatifs",
+    "level": 3,
+    "q": "Voilà la raison pour ____ je suis parti.",
+    "options": [
+      "laquelle",
+      "lequel",
+      "lesquelles"
+    ],
+    "answer": 0,
+    "explain": "Przyimek + rzeczownik wymaga lequel/laquelle. Raison jest rodzaju żeńskiego."
+  },
+  {
+    "id": "rel-04",
+    "topic": "pronoms relatifs",
+    "level": 3,
+    "q": "Ce ____ me plaît, c'est le calme.",
+    "options": [
+      "que",
+      "qui",
+      "dont"
+    ],
+    "answer": 1,
+    "explain": "Ce pełni funkcję podmiotu czasownika plaît, więc ce qui."
+  },
+  {
+    "id": "rel-05",
+    "topic": "pronoms relatifs",
+    "level": 3,
+    "q": "Je ne sais pas ce ____ tu parles.",
+    "options": [
+      "que",
+      "qui",
+      "dont"
+    ],
+    "answer": 2,
+    "explain": "Parler de, więc ce dont."
+  },
+  {
+    "id": "tps-01",
+    "topic": "depuis / il y a / pendant",
+    "level": 2,
+    "q": "J'habite à Varsovie ____ cinq ans.",
+    "options": [
+      "il y a",
+      "depuis",
+      "pendant"
+    ],
+    "answer": 1,
+    "explain": "Depuis + présent: czynność trwa do teraz."
+  },
+  {
+    "id": "tps-02",
+    "topic": "depuis / il y a / pendant",
+    "level": 2,
+    "q": "Je suis allé en France ____ trois ans.",
+    "options": [
+      "depuis",
+      "il y a",
+      "pendant"
+    ],
+    "answer": 1,
+    "explain": "Il y a + okres = temu (punkt w przeszłości)."
+  },
+  {
+    "id": "tps-03",
+    "topic": "depuis / il y a / pendant",
+    "level": 2,
+    "q": "J'ai vécu à Lyon ____ deux ans, puis je suis parti.",
+    "options": [
+      "depuis",
+      "il y a",
+      "pendant"
+    ],
+    "answer": 2,
+    "explain": "Pendant: okres z granicami, zakończony."
+  },
+  {
+    "id": "ger-01",
+    "topic": "gérondif",
+    "level": 2,
+    "q": "Elle chante ____ la vaisselle.",
+    "options": [
+      "en faisant",
+      "faisant",
+      "à faire"
+    ],
+    "answer": 0,
+    "explain": "Gérondif (en + -ant) oznacza dwie jednoczesne czynności tego samego podmiotu."
+  },
+  {
+    "id": "fan-01",
+    "topic": "futur antérieur",
+    "level": 3,
+    "q": "Demain à cette heure-ci, j'____ déjà fini mon examen.",
+    "options": [
+      "ai",
+      "aurai",
+      "avais"
+    ],
+    "answer": 1,
+    "explain": "Futur antérieur: czynność zakończona przed określonym punktem w przyszłości."
+  },
+  {
+    "id": "pas-01",
+    "topic": "passif",
+    "level": 2,
+    "q": "Ce roman ____ en 1950 par un auteur inconnu.",
+    "options": [
+      "a écrit",
+      "a été écrit",
+      "écrivait"
+    ],
+    "answer": 1,
+    "explain": "Strona bierna w passé composé: a été + participe."
+  },
+  {
+    "id": "dis-01",
+    "topic": "concordance des temps",
+    "level": 3,
+    "q": "Il m'a dit qu'il ____ le lendemain.",
+    "options": [
+      "viendra",
+      "viendrait",
+      "vient"
+    ],
+    "answer": 1,
+    "explain": "W mowie zależnej po czasie przeszłym futur zamienia się w conditionnel."
+  },
+  {
+    "id": "prp-01",
+    "topic": "prépositions après les verbes",
+    "level": 2,
+    "q": "Elle a oublié ____ fermer la porte.",
+    "options": [
+      "à",
+      "de",
+      "pour"
+    ],
+    "answer": 1,
+    "explain": "Oublier de + bezokolicznik."
+  },
+  {
+    "id": "prp-02",
+    "topic": "prépositions après les verbes",
+    "level": 2,
+    "q": "Il a réussi ____ passer l'examen.",
+    "options": [
+      "à",
+      "de",
+      "pour"
+    ],
+    "answer": 0,
+    "explain": "Réussir à + bezokolicznik."
+  },
+  {
+    "id": "con-01",
+    "topic": "savoir / connaître",
+    "level": 2,
+    "q": "Tu ____ où est la gare ?",
+    "options": [
+      "connais",
+      "sais",
+      "sait"
+    ],
+    "answer": 1,
+    "explain": "Savoir + pytanie zależne (où, quand, si). Connaître dotyczy osób i miejsc."
+  },
+  {
+    "id": "cmp-01",
+    "topic": "comparatifs",
+    "level": 2,
+    "q": "Ce vin est ____ que l'autre.",
+    "options": [
+      "meilleur",
+      "mieux",
+      "plus bon"
+    ],
+    "answer": 0,
+    "explain": "Przymiotnik bon daje meilleur."
+  },
+  {
+    "id": "cmp-02",
+    "topic": "comparatifs",
+    "level": 2,
+    "q": "Il chante ____ que moi.",
+    "options": [
+      "meilleur",
+      "mieux",
+      "plus bien"
+    ],
+    "answer": 1,
+    "explain": "Przysłówek bien daje mieux."
+  },
+  {
+    "id": "div-01",
+    "topic": "divers",
+    "level": 3,
+    "q": "J'ai failli ____ le train.",
+    "options": [
+      "rater",
+      "raté",
+      "ratant"
+    ],
+    "answer": 0,
+    "explain": "Faillir + bezokolicznik oznacza o mało nie."
+  },
+  {
+    "id": "div-02",
+    "topic": "divers",
+    "level": 2,
+    "q": "Il y a beaucoup ____ monde ici.",
+    "options": [
+      "de",
+      "du",
+      "des"
+    ],
+    "answer": 0,
+    "explain": "Wyrażenia ilości łączą się z de, bez rodzajnika: beaucoup de monde."
+  },
+  {
+    "id": "div-03",
+    "topic": "divers",
+    "level": 2,
+    "q": "Je n'ai pas ____ argent.",
+    "options": [
+      "d'",
+      "de l'",
+      "l'"
+    ],
+    "answer": 0,
+    "explain": "Po przeczeniu rodzajnik cząstkowy zmienia się w de: pas d'argent."
+  },
+  {
+    "id": "div-04",
+    "topic": "divers",
+    "level": 2,
+    "q": "Tout le monde ____ content.",
+    "options": [
+      "est",
+      "sont",
+      "sommes"
+    ],
+    "answer": 0,
+    "explain": "Tout le monde to liczba pojedyncza."
+  }
+]
